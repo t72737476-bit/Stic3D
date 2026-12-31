@@ -1,0 +1,4 @@
+{"demo":true,"gaya":"vs","ide":"contoh: menabung vs foya-foya","adegan":[
+{"teks":"Si pintar menyimpan gabahnya.","latar":"desa","karakter":[{"x":0,"topi":"topi","baju":"#2e9c57","emosi":"sombong"}],"benda":[{"jenis":"karung","x":-1.2,"z":-0.4},{"jenis":"karung","x":1.2,"z":-0.4}]},
+{"teks":"Si bodoh langsung berpesta!","latar":"desa","karakter":[{"x":0,"baju":"#d8342c","emosi":"senang","aksi":"tertawa"}],"benda":[{"jenis":"meja","x":0,"z":-1}],"onomatope":"HAHA!","sfx":[{"nama":"pop","t":0}]}
+]}

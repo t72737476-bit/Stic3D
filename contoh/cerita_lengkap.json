@@ -1,0 +1,408 @@
+{
+ "gaya": "edukasi",
+ "ide": "contoh: pupuk berlebihan",
+ "tokoh": {
+  "darman": {
+   "topi": "caping",
+   "baju": "#2f7fb8",
+   "celana": "#3a3f52"
+  },
+  "sari": {
+   "topi": "kerudung",
+   "warnaKerudung": "#8a3f8f",
+   "baju": "#a94a9c",
+   "celana": "#4a3050"
+  }
+ },
+ "adegan": [
+  {
+   "babak": "hook",
+   "teks": "Semua cabainya layu. Pelakunya? *Dia sendiri.*",
+   "durasi": 4.5,
+   "latar": "kebun",
+   "gerak": "crane",
+   "shot": "sedang",
+   "hook_teks": "PUPUK BANYAK\nPANEN MATI?",
+   "karakter": [
+    {
+     "id": "darman",
+     "x": 0,
+     "emosi": "kaget"
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "cabai",
+     "x": -0.9,
+     "z": 0.5,
+     "layu": true,
+     "skala": 1.0,
+     "jumlah": 3
+    },
+    {
+     "jenis": "cabai",
+     "x": 0.9,
+     "z": 0.5,
+     "layu": true,
+     "skala": 1.0,
+     "jumlah": 3
+    },
+    {
+     "jenis": "cabai",
+     "x": -1.2,
+     "z": -1.2,
+     "layu": true,
+     "skala": 1.0,
+     "jumlah": 3
+    },
+    {
+     "jenis": "cabai",
+     "x": 1.2,
+     "z": -1.2,
+     "layu": true,
+     "skala": 1.0,
+     "jumlah": 3
+    },
+    {
+     "jenis": "cabai",
+     "x": 0,
+     "z": -2,
+     "layu": true,
+     "skala": 1,
+     "jumlah": 5
+    }
+   ],
+   "sfx": [
+    {
+     "nama": "kaget",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "babak": "masalah",
+   "teks": "Padahal Pak Darman merawatnya setiap pagi.",
+   "durasi": 4,
+   "latar": "kebun",
+   "karakter": [
+    {
+     "id": "darman",
+     "x": -0.45,
+     "emosi": "sedih",
+     "aksi": "jalan"
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "cabai",
+     "x": 0.6,
+     "z": -0.4,
+     "layu": true,
+     "skala": 1.0,
+     "jumlah": 3
+    },
+    {
+     "jenis": "cabai",
+     "x": -1.4,
+     "z": -1,
+     "layu": true,
+     "skala": 1.0,
+     "jumlah": 3
+    }
+   ]
+  },
+  {
+   "babak": "taruhan",
+   "teks": "Kalau panen ini gagal, uang sekolah anaknya *hilang.*",
+   "durasi": 4.5,
+   "latar": "desa",
+   "shot": "dekat",
+   "karakter": [
+    {
+     "id": "darman",
+     "x": 0,
+     "emosi": "sedih"
+    }
+   ],
+   "suasana": [
+    "angin"
+   ]
+  },
+  {
+   "babak": "usaha",
+   "teks": "Ia pikir tanamannya lapar. Jadi pupuknya ditambah.",
+   "durasi": 4.5,
+   "latar": "kebun",
+   "karakter": [
+    {
+     "id": "darman",
+     "x": -0.4,
+     "aksi": "tabur",
+     "emosi": "netral"
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "karung",
+     "x": -1.15,
+     "z": -0.3,
+     "teks": "PUPUK"
+    },
+    {
+     "jenis": "cabai",
+     "x": 1.15,
+     "z": -0.3,
+     "layu": true,
+     "skala": 0.9,
+     "jumlah": 2
+    }
+   ]
+  },
+  {
+   "babak": "rintangan",
+   "teks": "Besoknya? Daunnya makin kuning. Makin banyak yang *mati.*",
+   "durasi": 5,
+   "latar": "kebun",
+   "karakter": [
+    {
+     "id": "darman",
+     "x": -0.6,
+     "emosi": "takut"
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "cabai",
+     "x": 0.6,
+     "z": 0,
+     "layu": true,
+     "skala": 1.0,
+     "jumlah": 3
+    },
+    {
+     "jenis": "cabai",
+     "x": 1.1,
+     "z": -1,
+     "layu": true,
+     "skala": 1.0,
+     "jumlah": 3
+    },
+    {
+     "jenis": "cabai",
+     "x": -1.4,
+     "z": -1.1,
+     "layu": true,
+     "skala": 1.0,
+     "jumlah": 3
+    },
+    {
+     "jenis": "cabai",
+     "x": 0.2,
+     "z": -1.8,
+     "layu": true,
+     "skala": 1,
+     "jumlah": 5
+    }
+   ],
+   "efek": [
+    "getar"
+   ],
+   "sfx": [
+    {
+     "nama": "detak",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "babak": "titik_balik",
+   "teks": "Bu Sari menggali tanahnya. “Akarmu terbakar pupuk, Pak.”",
+   "durasi": 5.5,
+   "latar": "kebun",
+   "label": "Bu Sari",
+   "karakter": [
+    {
+     "id": "darman",
+     "x": -0.75,
+     "emosi": "kaget"
+    },
+    {
+     "id": "sari",
+     "x": 0.75,
+     "aksi": "tunjuk",
+     "arah": -1
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "cabai",
+     "x": 0,
+     "z": -0.6,
+     "layu": true,
+     "skala": 1,
+     "jumlah": 2
+    }
+   ]
+  },
+  {
+   "babak": "solusi",
+   "teks": "Sedikit saja, beri jarak dari batang.",
+   "durasi": 5,
+   "latar": "kebun",
+   "karakter": [
+    {
+     "id": "darman",
+     "x": -0.4,
+     "aksi": "tabur",
+     "emosi": "senang"
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "karung",
+     "x": -1.15,
+     "z": -0.3,
+     "teks": "PUPUK"
+    },
+    {
+     "jenis": "cabai",
+     "x": 1.15,
+     "z": -0.2,
+     "layu": false,
+     "skala": 0.9,
+     "jumlah": 2
+    },
+    {
+     "jenis": "papan",
+     "x": 1.2,
+     "z": -1.6,
+     "teks": "SEDIKIT\nBERJARAK",
+     "skala": 0.8
+    }
+   ]
+  },
+  {
+   "babak": "solusi",
+   "teks": "Lalu siram, supaya pupuknya larut dan tidak menumpuk.",
+   "durasi": 4.5,
+   "latar": "sungai",
+   "karakter": [
+    {
+     "id": "darman",
+     "x": -0.5,
+     "aksi": "tunjuk"
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "cabai",
+     "x": 0.8,
+     "z": -0.2,
+     "layu": false,
+     "skala": 1,
+     "jumlah": 2
+    },
+    {
+     "jenis": "genangan",
+     "x": 0.8,
+     "z": 0.1,
+     "skala": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "nama": "percikan",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "babak": "bukti",
+   "teks": "Tanaman barunya tumbuh hijau, buahnya merah lebat.",
+   "durasi": 4.5,
+   "latar": "kebun",
+   "gerak": "tarik",
+   "karakter": [
+    {
+     "id": "darman",
+     "x": 0,
+     "emosi": "senang",
+     "aksi": "tertawa"
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "cabai",
+     "x": -1.1,
+     "z": 0.2,
+     "layu": false,
+     "skala": 1.0,
+     "jumlah": 3
+    },
+    {
+     "jenis": "cabai",
+     "x": 1.1,
+     "z": 0.2,
+     "layu": false,
+     "skala": 1.0,
+     "jumlah": 3
+    },
+    {
+     "jenis": "cabai",
+     "x": -0.9,
+     "z": -1.2,
+     "layu": false,
+     "skala": 1.0,
+     "jumlah": 3
+    },
+    {
+     "jenis": "cabai",
+     "x": 0.9,
+     "z": -1.2,
+     "layu": false,
+     "skala": 1.0,
+     "jumlah": 3
+    },
+    {
+     "jenis": "cabai",
+     "x": 0,
+     "z": -2,
+     "layu": false,
+     "skala": 1.1,
+     "jumlah": 5
+    }
+   ]
+  },
+  {
+   "babak": "penutup",
+   "teks": "Ternyata tanaman juga bisa *kekenyangan.* Pupukmu sudah pas?",
+   "durasi": 5,
+   "latar": "kebun",
+   "gerak": "dorong",
+   "karakter": [
+    {
+     "id": "darman",
+     "x": -0.6,
+     "emosi": "senang",
+     "aksi": "lambai"
+    },
+    {
+     "id": "sari",
+     "x": 0.65,
+     "emosi": "senang",
+     "arah": -1
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "cabai",
+     "x": 0,
+     "z": -0.8,
+     "layu": false,
+     "skala": 1,
+     "jumlah": 5
+    }
+   ]
+  }
+ ]
+}

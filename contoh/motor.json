@@ -1,0 +1,46 @@
+{"demo":true,
+ "gaya": "edukasi",
+ "ide": "contoh: naik motor",
+ "musik": "ceria",
+ "tokoh": {
+  "budi": {
+   "topi": "helm",
+   "baju": "#c0392b",
+   "celana": "#23252e",
+   "aksesoris": [
+    "ransel"
+   ]
+  }
+ },
+ "adegan": [
+  {
+   "teks": "Budi berangkat ke pasar naik motor, helm selalu dipakai.",
+   "durasi": 5,
+   "latar": "jalan_raya",
+   "shot": "sedang",
+   "gerak": "diam",
+   "karakter": [
+    {
+     "id": "budi",
+     "x": 0,
+     "aksi": "motor",
+     "emosi": "senang"
+    }
+   ]
+  },
+  {
+   "teks": "Jalan santai saja, yang penting selamat sampai tujuan.",
+   "durasi": 5,
+   "latar": "jalan_raya",
+   "shot": "sedang",
+   "gerak": "putar",
+   "karakter": [
+    {
+     "id": "budi",
+     "x": 0,
+     "aksi": "motor"
+    }
+   ]
+  }
+ ]
+}

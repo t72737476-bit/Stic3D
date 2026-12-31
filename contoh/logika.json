@@ -1,0 +1,4 @@
+{"demo":true,"gaya":"logika","ide":"contoh: hitung tong sampah","adegan":[
+{"teks":"Ada seratus tong sampah dan satu truk.","latar":"jalan","angka":"100","karakter":[{"x":-1,"kulit":"#ffffff","topi":"topi","baju":"#f26b21","emosi":"bingung"}],"benda":[{"jenis":"truk","x":1,"z":-2}]},
+{"teks":"Berapa kali truk itu harus berhenti?","latar":"jalan","angka":"?","karakter":[{"x":0,"kulit":"#ffffff","baju":"#3c9a4a","emosi":"kaget"}],"benda":[{"jenis":"truk","x":0,"z":-3}]}
+]}

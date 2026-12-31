@@ -1,0 +1,78 @@
+{"demo":true,
+ "gaya": "edukasi",
+ "ide": "contoh: mulsa jerami",
+ "tokoh": {
+  "budi": {
+   "topi": "caping",
+   "baju": "#e8a22c"
+  }
+ },
+ "adegan": [
+  {
+   "teks": "Pak Budi membawa padi dan menutup tanahnya dengan jerami.",
+   "latar": "sawah",
+   "karakter": [
+    {
+     "id": "budi",
+     "x": 0,
+     "aksi": "jalan",
+     "emosi": "senang"
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "karung",
+     "x": 1,
+     "z": -0.5,
+     "teks": "PADI"
+    },
+    {
+     "jenis": "pohon",
+     "x": -1.9,
+     "z": -3,
+     "buah": "#f0a020"
+    }
+   ]
+  },
+  {
+   "teks": "Hasilnya, tanah tetap lembap walau panas.",
+   "latar": "kebun",
+   "karakter": [
+    {
+     "id": "budi",
+     "x": -0.7,
+     "aksi": "tunjuk"
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "papan",
+     "x": 0.9,
+     "z": -0.8,
+     "teks": "TANAH\nLEMBAP"
+    }
+   ],
+   "efek": [
+    "daun"
+   ]
+  },
+  {
+   "teks": "Air sungai pun tidak perlu diambil terlalu sering.",
+   "latar": "sungai",
+   "karakter": [
+    {
+     "id": "budi",
+     "x": 0,
+     "emosi": "senang",
+     "aksi": "lambai"
+    }
+   ],
+   "sfx": [
+    {
+     "nama": "percikan",
+     "t": 0.3
+    }
+   ]
+  }
+ ]
+}

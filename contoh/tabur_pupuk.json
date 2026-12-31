@@ -1,0 +1,67 @@
+{"demo":true,
+ "gaya": "edukasi",
+ "ide": "contoh: menabur pupuk",
+ "musik": "ceria",
+ "tokoh": {
+  "tani": {
+   "topi": "caping",
+   "baju": "#d9822b",
+   "celana": "#33456b",
+   "aksesoris": [
+    "syal"
+   ]
+  }
+ },
+ "adegan": [
+  {
+   "teks": "Pagi hari, Pak Tani mulai menabur pupuk di kebunnya.",
+   "durasi": 5,
+   "latar": "kebun",
+   "shot": "sedang",
+   "karakter": [
+    {
+     "id": "tani",
+     "x": -0.4,
+     "aksi": "tabur",
+     "emosi": "senang"
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "karung",
+     "x": -1.15,
+     "z": -0.5,
+     "teks": "PUPUK"
+    },
+    {
+     "jenis": "tanaman",
+     "x": 1.1,
+     "z": -0.7,
+     "skala": 0.7
+    }
+   ]
+  },
+  {
+   "teks": "Taburkan merata, secukupnya, jangan menumpuk di batang.",
+   "durasi": 5,
+   "latar": "sawah",
+   "shot": "sedang",
+   "gerak": "dorong",
+   "karakter": [
+    {
+     "id": "tani",
+     "x": -0.4,
+     "aksi": "tabur"
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "tanaman",
+     "x": 1.2,
+     "z": -0.4,
+     "skala": 0.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{"demo":true,
+ "gaya": "horor",
+ "ide": "contoh: orang bunian",
+ "tokoh": {
+  "aku": {
+   "topi": "peci",
+   "baju": "#8a7452"
+  },
+  "cing": {
+   "jenis": "kucing"
+  }
+ },
+ "adegan": [
+  {
+   "teks": "Di kampungku, *jangan pernah* bersiul saat magrib.",
+   "latar": "desa_malam",
+   "waktu": "DESA HULU|18:05",
+   "shot": "sedang",
+   "efek": [
+    "kabut_buka"
+   ],
+   "karakter": [
+    {
+     "id": "aku",
+     "x": 0,
+     "aksi": "jalan"
+    }
+   ]
+  },
+  {
+   "teks": "Malam itu kucingku tiba-tiba *melompat*.",
+   "latar": "dalam_rumah",
+   "shot": "sedang",
+   "karakter": [
+    {
+     "id": "aku",
+     "x": -0.75,
+     "emosi": "kaget"
+    }
+   ],
+   "hewan": [
+    {
+     "id": "cing",
+     "x": 0.75,
+     "emosi": "kaget",
+     "arah": -1
+    }
+   ],
+   "efek": [
+    "debu"
+   ]
+  },
+  {
+   "teks": "Di luar, ada yang memanggil namaku.",
+   "latar": "hutan_malam",
+   "shot": "dekat",
+   "karakter": [
+    {
+     "id": "aku",
+     "emosi": "takut"
+    }
+   ],
+   "efek": [
+    "kabut"
+   ],
+   "sfx": [
+    {
+     "nama": "detak",
+     "t": 0.3
+    },
+    {
+     "nama": "detak",
+     "t": 0.7
+    }
+   ]
+  }
+ ]
+}

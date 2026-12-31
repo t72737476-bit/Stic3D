@@ -1,0 +1,76 @@
+{"demo":true,
+ "gaya": "edukasi",
+ "ide": "contoh: memancing",
+ "musik": "",
+ "tokoh": {
+  "udin": {
+   "topi": "topi",
+   "baju": "#2e9c57",
+   "celana": "#6b4a2b",
+   "aksesoris": [
+    "ransel"
+   ]
+  }
+ },
+ "adegan": [
+  {
+   "teks": "Udin duduk tenang menunggu ikan memakan umpannya.",
+   "durasi": 4.5,
+   "latar": "sungai",
+   "suasana": [
+    "angin"
+   ],
+   "karakter": [
+    {
+     "id": "udin",
+     "x": -0.75,
+     "aksi": "mancing",
+     "tarik": 99
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "kolam",
+     "x": 0.95,
+     "z": 0,
+     "skala": 0.66
+    }
+   ],
+   "sfx": [
+    {
+     "nama": "kicau",
+     "t": 0.3
+    },
+    {
+     "nama": "kicau",
+     "t": 0.7
+    }
+   ]
+  },
+  {
+   "teks": "Pelampungnya bergerak! Tarik! Dapat ikan besar!",
+   "durasi": 5,
+   "latar": "sungai",
+   "suasana": [
+    "angin"
+   ],
+   "karakter": [
+    {
+     "id": "udin",
+     "x": -0.75,
+     "aksi": "mancing",
+     "tarik": 1.6,
+     "emosi": "senang"
+    }
+   ],
+   "benda": [
+    {
+     "jenis": "kolam",
+     "x": 0.95,
+     "z": 0,
+     "skala": 0.66
+    }
+   ]
+  }
+ ]
+}
